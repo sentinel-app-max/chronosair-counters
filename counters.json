@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-04T21:01:27Z",
-  "runs": 2817,
-  "rows": 28170,
-  "paired_readings": 26469,
+  "generated_utc": "2026-12-04T22:02:55Z",
+  "runs": 2818,
+  "rows": 28180,
+  "paired_readings": 26479,
   "no_live_reference": 1701,
   "locations": 10,
   "first_run_utc": "2026-08-03T06:18:22+00:00",
-  "last_run_utc": "2026-12-04T21:01:15+00:00",
+  "last_run_utc": "2026-12-04T22:02:43+00:00",
   "days_running": 124
 }
