@@ -1,0 +1,528 @@
+{
+  "generated_utc": "2026-12-19T13:01:58Z",
+  "window_days": 21,
+  "stale_hours": 6.0,
+  "measured": 10,
+  "stale": 0,
+  "places": [
+    {
+      "location": "Nieuwoudtville_NC",
+      "regime": "pristine",
+      "station_name": "Karoo-NAQI",
+      "provider": "South Africa",
+      "collected_utc": "2026-12-19T13:01:43+00:00",
+      "run_age_hours": 0.0,
+      "station_age_hours": 1.0,
+      "age_hours": 1.0,
+      "state": "measured",
+      "window_days": 21,
+      "window_n": 501,
+      "window_other_stations": 0,
+      "window_median": 0.7,
+      "window_mean": 0.8,
+      "window_max": 5.7,
+      "pm25": 0.9,
+      "worse_than_pct": 67
+    },
+    {
+      "location": "KeurboomPark_CPT",
+      "regime": "coastal_metro",
+      "station_name": "Keurboom Park",
+      "provider": "AirGradient",
+      "collected_utc": "2026-12-19T13:01:43+00:00",
+      "run_age_hours": 0.0,
+      "station_age_hours": 1.0,
+      "age_hours": 1.0,
+      "state": "measured",
+      "window_days": 21,
+      "window_n": 501,
+      "window_other_stations": 0,
+      "window_median": 2.2,
+      "window_mean": 4.9,
+      "window_max": 50.0,
+      "pm25": 0.4,
+      "worse_than_pct": 24
+    },
+    {
+      "location": "Robertson_WC",
+      "regime": "rural",
+      "station_name": "Robertson Outdoor Sensor",
+      "provider": "AirGradient",
+      "collected_utc": "2026-12-19T13:01:43+00:00",
+      "run_age_hours": 0.0,
+      "station_age_hours": 1.0,
+      "age_hours": 1.0,
+      "state": "measured",
+      "window_days": 21,
+      "window_n": 501,
+      "window_other_stations": 0,
+      "window_median": 3.5,
+      "window_mean": 7.4,
+      "window_max": 183.9,
+      "pm25": 3.1,
+      "worse_than_pct": 43
+    },
+    {
+      "location": "RichardsBay_Harbour",
+      "regime": "industrial_coastal",
+      "station_name": "Harbour West, KZN, ZA.",
+      "provider": "AirGradient",
+      "collected_utc": "2026-12-19T13:01:43+00:00",
+      "run_age_hours": 0.0,
+      "station_age_hours": 1.0,
+      "age_hours": 1.0,
+      "state": "measured",
+      "window_days": 21,
+      "window_n": 501,
+      "window_other_stations": 0,
+      "window_median": 4.3,
+      "window_mean": 7.5,
+      "window_max": 274.5,
+      "pm25": 5.9,
+      "worse_than_pct": 61
+    },
+    {
+      "location": "CapeTown_CBD",
+      "regime": "coastal_metro",
+      "station_name": "Foreshore-NAQI",
+      "provider": "South Africa",
+      "collected_utc": "2026-12-19T13:01:43+00:00",
+      "run_age_hours": 0.0,
+      "station_age_hours": 1.0,
+      "age_hours": 1.0,
+      "state": "measured",
+      "window_days": 21,
+      "window_n": 415,
+      "window_other_stations": 1,
+      "window_median": 8.4,
+      "window_mean": 9.5,
+      "window_max": 51.2,
+      "pm25": 8.5,
+      "worse_than_pct": 51
+    },
+    {
+      "location": "eMbalenhle_Secunda",
+      "regime": "priority_area_settlement",
+      "station_name": "Secunda",
+      "provider": "South Africa",
+      "collected_utc": "2026-12-19T13:01:43+00:00",
+      "run_age_hours": 0.0,
+      "station_age_hours": 1.0,
+      "age_hours": 1.0,
+      "state": "measured",
+      "window_days": 21,
+      "window_n": 403,
+      "window_other_stations": 2,
+      "window_median": 7.5,
+      "window_mean": 9.5,
+      "window_max": 60.1,
+      "pm25": 10.1,
+      "worse_than_pct": 64
+    },
+    {
+      "location": "Steelpoort_LP",
+      "regime": "industrial_corridor",
+      "station_name": "Steelpoort",
+      "provider": "South Africa",
+      "collected_utc": "2026-12-19T13:01:43+00:00",
+      "run_age_hours": 0.0,
+      "station_age_hours": 1.0,
+      "age_hours": 1.0,
+      "state": "measured",
+      "window_days": 21,
+      "window_n": 501,
+      "window_other_stations": 0,
+      "window_median": 8.8,
+      "window_mean": 11.3,
+      "window_max": 101.0,
+      "pm25": 6.9,
+      "worse_than_pct": 32
+    },
+    {
+      "location": "PTA_North",
+      "regime": "inland_metro",
+      "station_name": "PTA-NORTH",
+      "provider": "AirGradient",
+      "collected_utc": "2026-12-19T13:01:43+00:00",
+      "run_age_hours": 0.0,
+      "station_age_hours": 1.0,
+      "age_hours": 1.0,
+      "state": "measured",
+      "window_days": 21,
+      "window_n": 501,
+      "window_other_stations": 0,
+      "window_median": 13.4,
+      "window_mean": 15.2,
+      "window_max": 44.0,
+      "pm25": 22.6,
+      "worse_than_pct": 79
+    },
+    {
+      "location": "Johannesburg_CBD",
+      "regime": "inland_metro",
+      "station_name": "Little John Park ",
+      "provider": "AirGradient",
+      "collected_utc": "2026-12-19T13:01:43+00:00",
+      "run_age_hours": 0.0,
+      "station_age_hours": 1.0,
+      "age_hours": 1.0,
+      "state": "measured",
+      "window_days": 21,
+      "window_n": 490,
+      "window_other_stations": 1,
+      "window_median": 15.9,
+      "window_mean": 16.8,
+      "window_max": 58.3,
+      "pm25": 21.9,
+      "worse_than_pct": 63
+    },
+    {
+      "location": "Vanderbijlpark_NWU",
+      "regime": "vaal_priority_area",
+      "station_name": "Zamdela-NAQI",
+      "provider": "South Africa",
+      "collected_utc": "2026-12-19T13:01:43+00:00",
+      "run_age_hours": 0.0,
+      "station_age_hours": 1.0,
+      "age_hours": 1.0,
+      "state": "measured",
+      "window_days": 21,
+      "window_n": 191,
+      "window_other_stations": 2,
+      "window_median": 18.1,
+      "window_mean": 21.2,
+      "window_max": 107.0,
+      "pm25": 14.8,
+      "worse_than_pct": 37
+    }
+  ],
+  "own_units": [
+    {
+      "name": "ChronosAIR 01",
+      "status": "on_test",
+      "measured_utc": "2026-12-19T13:01:30Z",
+      "first_seen_utc": "2026-10-04T18:31:53Z",
+      "readings": 1825,
+      "age_hours": 0.01,
+      "state": "measured",
+      "pm25_raw": 29.7,
+      "series_24h": [
+        {
+          "t": "2026-12-18T14:00:00Z",
+          "v": 24.0
+        },
+        {
+          "t": "2026-12-18T15:00:00Z",
+          "v": 23.0
+        },
+        {
+          "t": "2026-12-18T16:00:00Z",
+          "v": 27.3
+        },
+        {
+          "t": "2026-12-18T17:00:00Z",
+          "v": 51.3
+        },
+        {
+          "t": "2026-12-18T18:00:00Z",
+          "v": 39.2
+        },
+        {
+          "t": "2026-12-18T19:00:00Z",
+          "v": 38.0
+        },
+        {
+          "t": "2026-12-18T20:00:00Z",
+          "v": 40.2
+        },
+        {
+          "t": "2026-12-18T21:00:00Z",
+          "v": 25.7
+        },
+        {
+          "t": "2026-12-18T22:00:00Z",
+          "v": 29.7
+        },
+        {
+          "t": "2026-12-18T23:00:00Z",
+          "v": 29.7
+        },
+        {
+          "t": "2026-12-19T00:00:00Z",
+          "v": 31.5
+        },
+        {
+          "t": "2026-12-19T01:00:00Z",
+          "v": 30.8
+        },
+        {
+          "t": "2026-12-19T02:00:00Z",
+          "v": 31.2
+        },
+        {
+          "t": "2026-12-19T03:00:00Z",
+          "v": 34.7
+        },
+        {
+          "t": "2026-12-19T04:00:00Z",
+          "v": 36.7
+        },
+        {
+          "t": "2026-12-19T05:00:00Z",
+          "v": 37.7
+        },
+        {
+          "t": "2026-12-19T06:00:00Z",
+          "v": 31.3
+        },
+        {
+          "t": "2026-12-19T07:00:00Z",
+          "v": 29.5
+        },
+        {
+          "t": "2026-12-19T08:00:00Z",
+          "v": 28.8
+        },
+        {
+          "t": "2026-12-19T09:00:00Z",
+          "v": 21.3
+        },
+        {
+          "t": "2026-12-19T10:00:00Z",
+          "v": 28.2
+        },
+        {
+          "t": "2026-12-19T11:00:00Z",
+          "v": 30.7
+        },
+        {
+          "t": "2026-12-19T12:00:00Z",
+          "v": 35.2
+        },
+        {
+          "t": "2026-12-19T13:00:00Z",
+          "v": 29.7
+        }
+      ],
+      "mean_24h_raw": 31.9
+    },
+    {
+      "name": "ChronosAIR 02",
+      "status": "on_test",
+      "measured_utc": "2026-12-19T13:01:25Z",
+      "first_seen_utc": "2026-10-05T15:02:16Z",
+      "readings": 1803,
+      "age_hours": 0.01,
+      "state": "measured",
+      "pm25_raw": 23.0,
+      "series_24h": [
+        {
+          "t": "2026-12-18T14:00:00Z",
+          "v": 18.7
+        },
+        {
+          "t": "2026-12-18T15:00:00Z",
+          "v": 22.3
+        },
+        {
+          "t": "2026-12-18T16:00:00Z",
+          "v": 24.2
+        },
+        {
+          "t": "2026-12-18T17:00:00Z",
+          "v": 48.2
+        },
+        {
+          "t": "2026-12-18T18:00:00Z",
+          "v": 42.2
+        },
+        {
+          "t": "2026-12-18T19:00:00Z",
+          "v": 34.3
+        },
+        {
+          "t": "2026-12-18T20:00:00Z",
+          "v": 36.5
+        },
+        {
+          "t": "2026-12-18T21:00:00Z",
+          "v": 26.2
+        },
+        {
+          "t": "2026-12-18T22:00:00Z",
+          "v": 26.8
+        },
+        {
+          "t": "2026-12-18T23:00:00Z",
+          "v": 29.2
+        },
+        {
+          "t": "2026-12-19T00:00:00Z",
+          "v": 26.8
+        },
+        {
+          "t": "2026-12-19T01:00:00Z",
+          "v": 27.5
+        },
+        {
+          "t": "2026-12-19T02:00:00Z",
+          "v": 30.5
+        },
+        {
+          "t": "2026-12-19T03:00:00Z",
+          "v": 31.7
+        },
+        {
+          "t": "2026-12-19T04:00:00Z",
+          "v": 34.8
+        },
+        {
+          "t": "2026-12-19T05:00:00Z",
+          "v": 34.3
+        },
+        {
+          "t": "2026-12-19T06:00:00Z",
+          "v": 24.8
+        },
+        {
+          "t": "2026-12-19T07:00:00Z",
+          "v": 25.8
+        },
+        {
+          "t": "2026-12-19T08:00:00Z",
+          "v": 24.2
+        },
+        {
+          "t": "2026-12-19T09:00:00Z",
+          "v": 21.2
+        },
+        {
+          "t": "2026-12-19T10:00:00Z",
+          "v": 26.5
+        },
+        {
+          "t": "2026-12-19T11:00:00Z",
+          "v": 27.3
+        },
+        {
+          "t": "2026-12-19T12:00:00Z",
+          "v": 35.5
+        },
+        {
+          "t": "2026-12-19T13:00:00Z",
+          "v": 23.0
+        }
+      ],
+      "mean_24h_raw": 29.3
+    },
+    {
+      "name": "JWX 1",
+      "status": "on_test",
+      "measured_utc": "2026-12-19T13:01:31Z",
+      "first_seen_utc": "2026-10-06T06:37:50Z",
+      "readings": 1741,
+      "age_hours": 0.01,
+      "state": "measured",
+      "pm25_raw": 21.8,
+      "series_24h": [
+        {
+          "t": "2026-12-18T14:00:00Z",
+          "v": 16.5
+        },
+        {
+          "t": "2026-12-18T15:00:00Z",
+          "v": 22.7
+        },
+        {
+          "t": "2026-12-18T16:00:00Z",
+          "v": 22.2
+        },
+        {
+          "t": "2026-12-18T17:00:00Z",
+          "v": 24.8
+        },
+        {
+          "t": "2026-12-18T18:00:00Z",
+          "v": 24.8
+        },
+        {
+          "t": "2026-12-18T19:00:00Z",
+          "v": 27.8
+        },
+        {
+          "t": "2026-12-18T20:00:00Z",
+          "v": 34.5
+        },
+        {
+          "t": "2026-12-18T21:00:00Z",
+          "v": 24.7
+        },
+        {
+          "t": "2026-12-18T22:00:00Z",
+          "v": 32.0
+        },
+        {
+          "t": "2026-12-18T23:00:00Z",
+          "v": 23.3
+        },
+        {
+          "t": "2026-12-19T00:00:00Z",
+          "v": 34.8
+        },
+        {
+          "t": "2026-12-19T01:00:00Z",
+          "v": 32.0
+        },
+        {
+          "t": "2026-12-19T02:00:00Z",
+          "v": 24.5
+        },
+        {
+          "t": "2026-12-19T03:00:00Z",
+          "v": 29.7
+        },
+        {
+          "t": "2026-12-19T04:00:00Z",
+          "v": 29.2
+        },
+        {
+          "t": "2026-12-19T05:00:00Z",
+          "v": 24.2
+        },
+        {
+          "t": "2026-12-19T06:00:00Z",
+          "v": 23.3
+        },
+        {
+          "t": "2026-12-19T07:00:00Z",
+          "v": 19.5
+        },
+        {
+          "t": "2026-12-19T08:00:00Z",
+          "v": 17.5
+        },
+        {
+          "t": "2026-12-19T09:00:00Z",
+          "v": 19.3
+        },
+        {
+          "t": "2026-12-19T10:00:00Z",
+          "v": 20.2
+        },
+        {
+          "t": "2026-12-19T11:00:00Z",
+          "v": 23.3
+        },
+        {
+          "t": "2026-12-19T12:00:00Z",
+          "v": 24.2
+        },
+        {
+          "t": "2026-12-19T13:00:00Z",
+          "v": 21.8
+        }
+      ],
+      "mean_24h_raw": 24.9
+    }
+  ]
+}
